@@ -31,6 +31,13 @@ The example uses a short search phrase. Look for a follow-up question about when
 
 The script prints JSON with the server version and `coverage`. When available, `service` includes the question, `status`, `answer`, `follow_up` and `source`. Use the linked source to check scope and pricing. A budget is preliminary.
 
+## Homeowner questions
+
+- [How to trace a leak above an Everett kitchen](https://add-bath.com/questions/#ceiling)
+- [Repair costs for a leaking shower in Lynnwood](https://add-bath.com/questions/#cost)
+
+[Browse the questions](https://add-bath.com/questions/) or use MCP `resources/read` with the full URL of the [Markdown guide](https://add-bath.com/questions.md) or [JSON catalog](https://add-bath.com/questions.json). The JSON field `alternativePhrasings` groups related searches under one answer. Use the record’s `url` to cite it. The [Schema.org feed](https://add-bath.com/feeds/questions.jsonl) contains one question and its answer per line.
+
 ## Public references
 
 - [Service descriptions](https://add-bath.com/services.md) and [coverage](https://add-bath.com/service-areas.md)
